@@ -75,5 +75,20 @@ export const appRouter = [
         ]
     }
 }
-
+```
+您还可以为页面配置权限，在左侧菜单初始化的时候，会通过当前登录用户的权限值来过滤路由配置，从而决定在左侧菜单栏显示哪些选项。权限配置很简单，只需在路由对象里设置'access'属性即可：
+```
+    {
+        path: '/access-test',
+        icon: 'lock-combination',
+        title: '权限测试页',
+        name: 'accesstest',
+        access: 0,  // 如果设置access值，那么当登录用户的权限值不为0时则该菜单及其二级菜单都不会出现在左侧菜单栏；
+                    // 如果不设置access值，那么该菜单默认显示；
+                    // access如果只有一个权限值过滤，那么直接写一个数字即可（如这的0）,如果有多个，则写成数组类型（如[0,1]）。
+        component: Main,
+        children: [
+            { path: 'index', title: '权限测试页', name: 'accesstest_index' }
+        ]
+    },
 ```
