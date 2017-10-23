@@ -1,3 +1,3 @@
-## Getting Started
+## 配置
 
 * [基础配置](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
