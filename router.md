@@ -38,7 +38,8 @@ export const otherRouter = {
 export const appRouter = [
     {  // a.第一种情况：只有一级菜单
         path: '/access',  // 必填
-        redirect: '/access/index',  // 建议填写，定义重定向将在输入'域名/access'时定向到'域名/access/index'，否则将不会加载页面
+        redirect: '/access/index',  // 必填，定义重定向将在输入'域名/access'时定向到'域名/access/index'，否则将不会加载页面
+                                    // 这的/access/index中的index即为子路由的路径
         icon: 'key',  // 必填，此icon将显示在左侧菜单栏
         name: 'access',  // 必填
         title: '权限管理',  // 必填，此title值将显示在左侧菜单栏
@@ -54,6 +55,8 @@ export const appRouter = [
     },
     {  // b.第二种情况：有二级菜单
         path: '/component',  // 必填
+        redirect: '/component/text-editor',  // 必填，定义重定向将在输入'域名/component'时定向到'域名/component/text-editor'
+                                             // 这样如果地址栏只输入'域名/component'就调到第一个二级菜单，否则会报错
         icon: 'social-buffer',  // 必填，同上
         name: 'component',  // 必填，同上
         title: '组件',  // 必填，同上
