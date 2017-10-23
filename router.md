@@ -21,7 +21,7 @@ export const loginRouter = {
 export const otherRouter = {
     path: '/',  // 必填
     name: 'otherRouter',  // 必填，在面包屑处理中需要用到，值固定为otherRouter（或者可以在./src/libs/util.js中修改）
-    redirect: '/home',  // 必填，在浏览器地址栏输入域名时默认重定向到home页
+    redirect: '/home',  // 选填，这里如果不填在浏览器地址栏输入域名后自动跳转到首页
     component: Main,  // 必填，主组件，用于加载侧边栏和右侧面包屑、标签栏、工具条、子页面路由视图等
     children: [  // 在Main右侧视图显示的页面都要作为otherRouter的children来添加
         {  // home页面
@@ -38,8 +38,7 @@ export const otherRouter = {
 export const appRouter = [
     {  // a.第一种情况：只有一级菜单
         path: '/access',  // 必填
-        redirect: '/access/index',  // 必填，定义重定向将在输入'域名/access'时定向到'域名/access/index'，否则将不会加载页面
-                                    // 这的/access/index中的index即为子路由的路径
+        redirect: '/access/index',  // 选填，如果不填也会跳转到这个路径
         icon: 'key',  // 必填，此icon将显示在左侧菜单栏
         name: 'access',  // 必填
         title: '权限管理',  // 必填，此title值将显示在左侧菜单栏
@@ -55,8 +54,7 @@ export const appRouter = [
     },
     {  // b.第二种情况：有二级菜单
         path: '/component',  // 必填
-        redirect: '/component/text-editor',  // 必填，定义重定向将在输入'域名/component'时定向到'域名/component/text-editor'
-                                             // 这样如果地址栏只输入'域名/component'就调到第一个二级菜单，否则会报错
+        redirect: '/component/text-editor',  // 选填，如果不填在地址栏输入'域名/access'时将默认打开此一级菜单对应的第一个二级菜单页面
         icon: 'social-buffer',  // 必填，同上
         name: 'component',  // 必填，同上
         title: '组件',  // 必填，同上
