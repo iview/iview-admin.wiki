@@ -1,4 +1,4 @@
-## 教程
+## 教程Tutorial
 
 * [编译运行](https://github.com/iview/iview-admin/wiki/start)
 * 配置
