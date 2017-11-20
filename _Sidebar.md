@@ -1,5 +1,5 @@
-## 教程Tutorial
+## 教程 Tutorial
 
-* [编译运行](https://github.com/iview/iview-admin/wiki/start)
-* 配置
-    * [路由配置](https://github.com/iview/iview-admin/wiki/router)
+* [编译运行 Run](https://github.com/iview/iview-admin/wiki/start)
+* 配置 Configuration
+    * [路由配置 Router](https://github.com/iview/iview-admin/wiki/router)
