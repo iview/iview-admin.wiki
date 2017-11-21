@@ -6,4 +6,4 @@
 
 * [Run](https://github.com/iview/iview-admin/wiki/Start_EN)
 * Configuration
-    * [Router](https://github.com/iview/iview-admin/wiki/router)
+    * [Router](https://github.com/iview/iview-admin/wiki/Router_EN)
